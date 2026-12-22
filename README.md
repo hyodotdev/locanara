@@ -4,6 +4,15 @@
 
 On-Device AI Framework for iOS and Android
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> We were building and looking after too many separate modules and libraries. The work became too fragmented to maintain each one well, and we are sorry for the trouble this causes you.
+>
+> From now on, everything is managed in one place: [**Crosstive**](https://github.com/hyodotdev/crosstive) ([docs](https://crosstive.hyo.dev)), a framework for React Native apps whose mobile and web APIs are specified in Rust. On-device AI will be developed there as a Crosstive module.
+>
+> The versions already published stay available, and the code here stays readable under its license, but there will be no more updates, fixes, or answers to issues. Please open new requests in the [Crosstive issues](https://github.com/hyodotdev/crosstive/issues).
+
 [![License](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 
 ---
